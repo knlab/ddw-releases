@@ -2,7 +2,7 @@
 
 **Markdown で、設計書からスライドまで。**
 
-Markdown で設計書やスライドを書き、図や数式を入れて HTML / PDF に出力できる、Windows 用の日本語テキストエディタです。1998 年の NPro98 から進化してきた D&D Works の最新版です。
+Markdown で設計書やスライドを書き、図や数式を入れて HTML / PDF に出力できる、Windows 用の日本語テキストエディタです。1998 年の Npro98 から進化してきた D&D Works の最新版です。
 
 詳しい紹介: [日本語](https://knlab.nobody.jp/ja/ddw/) / [English](https://knlab.nobody.jp/en/ddw/)
 
